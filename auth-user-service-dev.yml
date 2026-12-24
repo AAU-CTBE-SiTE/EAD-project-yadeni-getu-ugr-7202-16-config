@@ -24,3 +24,8 @@ management:
 
 welcome:
   message: "Hello from config (dev)"
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}
+    expiration-seconds: 3600
