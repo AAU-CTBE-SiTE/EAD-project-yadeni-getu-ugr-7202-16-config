@@ -1,3 +1,4 @@
+
 server:
   port: 8081
 
@@ -29,8 +30,6 @@ app:
   jwt:
     secret: ${JWT_SECRET}
     expiration-seconds: 3600
-    
-app:
   admin:
     email: admin@restaurant.local
     password: ${ADMIN_PASSWORD}
