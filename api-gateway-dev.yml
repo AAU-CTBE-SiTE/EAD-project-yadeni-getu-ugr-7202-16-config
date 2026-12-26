@@ -1,3 +1,4 @@
+
 server:
   port: 8080
 
@@ -17,19 +18,30 @@ spring:
     gateway:
       server:
         webflux:
+          globalcors:
+            cors-configurations:
+              '[/**]':
+                allowedOrigins:
+                  - "http://localhost:5173"
+                allowedMethods: [GET, POST, PUT, PATCH, DELETE, OPTIONS]
+                allowedHeaders: "*"
+
           routes:
             - id: auth-user-service
               uri: lb://auth-user-service
               predicates:
                 - Path=/api/auth/**, /api/users/**
+
             - id: menu-inventory-service
               uri: lb://menu-inventory-service
               predicates:
                 - Path=/api/foods/**, /api/categories/**, /api/ingredients/**
+
             - id: order-service
               uri: lb://order-service
               predicates:
                 - Path=/api/orders/**, /api/tables/**, /api/reservations/**, /api/bills/**
+
             - id: ai-service
               uri: lb://ai-service
               predicates:
