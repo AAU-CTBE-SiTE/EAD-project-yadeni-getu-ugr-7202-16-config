@@ -1,0 +1,15 @@
+﻿server:
+  port: 8084
+
+spring:
+  ai:
+    ollama:
+      base-url: http://ollama:11434
+  http:
+    client:
+      connect-timeout: 5s
+      read-timeout: 120s
+
+app:
+  jwt:
+    secret: ${JWT_SECRET}

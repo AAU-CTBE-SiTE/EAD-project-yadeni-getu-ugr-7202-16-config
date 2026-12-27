@@ -1,4 +1,3 @@
-
 server:
   port: 8081
 
@@ -33,3 +32,6 @@ app:
   admin:
     email: admin@restaurant.local
     password: ${ADMIN_PASSWORD}
+  demo-users:
+    enabled: true
+    password: ${DEMO_PASSWORD:}
