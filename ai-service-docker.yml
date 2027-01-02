@@ -1,4 +1,4 @@
-﻿server:
+server:
   port: 8084
 
 spring:
@@ -6,7 +6,7 @@ spring:
     ollama:
       base-url: http://ollama:11434
   http:
-    client:
+    clients:
       connect-timeout: 5s
       read-timeout: 120s
 
