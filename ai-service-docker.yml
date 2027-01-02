@@ -4,7 +4,7 @@ server:
 spring:
   ai:
     ollama:
-      base-url: http://ollama:11434
+      base-url: ${OLLAMA_BASE_URL:http://ollama:11434}
   http:
     clients:
       connect-timeout: 5s
